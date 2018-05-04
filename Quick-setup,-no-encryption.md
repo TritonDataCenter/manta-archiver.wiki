@@ -1,3 +1,4 @@
+1. Java 1.8 or newer must be installed.
 1. Download the [lastest release JAR](https://github.com/joyent/manta-archiver/releases).
 2. Generate a configuration file. This will generate a file named `env.sh` in the current directory.
     ```bash
