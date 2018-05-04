@@ -1,23 +1,24 @@
-1. Download the [lastest release JAR](https://github.com/joyent/manta-archiver/releases).
-2. Generate a secret key file using the `generate-key` subcommand, providing the desired encryption strength and the path at which the key will be generated. Be sure to keep this secret key in a safe place, as losing the key means losing access to your data.
+1. Java 1.8 or newer must be installed. Please see the [notice about stronger encryption](https://github.com/joyent/manta-archiver#encryption) if you wish to use a key size larger than 128 bits.
+2. Download the [lastest release JAR](https://github.com/joyent/manta-archiver/releases).
+3. Generate a secret key file using the `generate-key` subcommand, providing the desired encryption strength and the path at which the key will be generated. Be sure to keep this secret key in a safe place, as losing the key means losing access to your data.
     ```bash
     $ java -jar manta-archiver-1.0.0.jar generate-key [128, 192, 256] [<local-path>]
     ```
-3. Generate a configuration file with the key strength from the previous command. This will generate a file named `env.sh` in the current directory.
+4. Generate a configuration file with the key strength from the previous command. This will generate a file named `env.sh` in the current directory.
     ```bash
     $ java -jar manta-archiver-1.0.0.jar generate-env [128, 192, 256]
     ```
-4. Source `env.sh`. This uses the generated file to configure manta-archiver. This script also performs some sanity checks and will display suggestions for fixing common errors. Don't forget to edit the file and set MANTA_PASSWORD if your key requires a passphrase!
+5. Source `env.sh`. This uses the generated file to configure manta-archiver. This script also performs some sanity checks and will display suggestions for fixing common errors. Don't forget to edit the file and set MANTA_PASSWORD if your key requires a passphrase!
     ```bash
     $ source env.sh
     ```
-4. You should now be able to run the `connect-test` subcommand:
+6. You should now be able to run the `connect-test` subcommand:
     ```bash
     $ java -jar manta-archiver-1.0.0.jar connect-test
     ...
     Request was successful
     ```
-5. Finally, archive a folder with the `upload` subcommand:
+6. Finally, archive a folder with the `upload` subcommand:
     ```bash
     $ java -jar manta-archiver-1.0.0.jar upload .../path/to/local/directory/ ~~/stor/path/to/remote/directory/
     Maven Archiver - Upload
