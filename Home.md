@@ -2,6 +2,6 @@ Welcome to the manta-archiver wiki!
 
 # Setup instructions
 
-- [Quick, no encryption](wiki/setup-quick-no-encryption)
-- [Quick, with encryption](wiki/setup-quick-with-encryption)
+- [Quick, no encryption](wiki/Quick-setup,-no-encryption)
+- [Quick, with encryption](wiki/Quick-setup,-with-encryption)
 - [Advanced](/wiki/setup-advanced)
