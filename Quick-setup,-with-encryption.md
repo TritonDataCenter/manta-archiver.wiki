@@ -2,7 +2,7 @@
 2. Download the [lastest release JAR](https://github.com/joyent/manta-archiver/releases).
 3. Generate a secret key file using the `generate-key` subcommand, providing the desired encryption strength and the path at which the key will be generated. Be sure to keep this secret key in a safe place, as losing the key means losing access to your data.
     ```bash
-    $ java -jar manta-archiver-1.0.0.jar generate-key [128, 192, 256] [<local-path>]
+    $ java -jar manta-archiver-1.0.0.jar generate-key [128, 192, 256] <local-path>
     ```
 4. Generate a configuration file with the key strength from the previous command. This will generate a file named `env.sh` in the current directory.
     ```bash
